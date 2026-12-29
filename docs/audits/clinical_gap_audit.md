@@ -1,6 +1,6 @@
 # Clinical gap audit
 
-Generated: `2026-12-28T18:01:55Z`
+Generated: `2026-12-29T15:55:37Z`
 
 This is a coverage/governance audit, not a clinical recommendation set.
 It makes the five largest known gaps measurable and repeatable.
